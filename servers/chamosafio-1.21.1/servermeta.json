@@ -1,7 +1,7 @@
 {
   "$schema": "file:///C:/Users/danie/Desktop/kimi-launcher-dist/schemas/ServerMetaSchema.schema.json",
   "meta": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "name": "Chamosafío",
     "description": "Minecraft 1.21.1 · Fabric",
     "address": "chamosafio.duckdns.org:25565",
