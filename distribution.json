@@ -6,7 +6,7 @@
       "name": "Chamosafío",
       "description": "Minecraft 1.21.1 · Fabric",
       "icon": "https://nokimislayer.github.io/kimi-launcher-dist/servers/chamosafio-1.21.1/icono.png",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "address": "chamosafio.duckdns.org:25565",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
@@ -117,9 +117,9 @@
           "name": "Chamosafío",
           "type": "FabricMod",
           "artifact": {
-            "size": 6623246,
+            "size": 8020372,
             "url": "https://nokimislayer.github.io/kimi-launcher-dist/servers/chamosafio-1.21.1/fabricmods/required/chamosafio-0.1.0.jar",
-            "MD5": "96c429bf05776502919ddc3aef3d94e2"
+            "MD5": "a250fb04213a3023e4a7532d82e8663d"
           }
         },
         {
