@@ -1,0 +1,4 @@
+# Los mods ajenos se descargan desde Modrinth (publicar.mjs cambia sus enlaces).
+# Se guardan aquí solo para que Nebula calcule sus datos; no se suben.
+servers/*/fabricmods/**/*.jar
+!servers/*/fabricmods/**/chamosafio-*.jar

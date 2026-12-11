@@ -1,0 +1,178 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "chamosafio-1.21.1",
+      "name": "Chamosafío",
+      "description": "Minecraft 1.21.1 · Fabric",
+      "icon": "https://nokimislayer.github.io/kimi-launcher-dist/servers/chamosafio-1.21.1/icono.png",
+      "version": "1.0.0",
+      "address": "chamosafio.duckdns.org:25565",
+      "minecraftVersion": "1.21.1",
+      "mainServer": true,
+      "autoconnect": false,
+      "javaOptions": {
+        "supported": ">=21",
+        "suggestedMajor": 21,
+        "ram": {
+          "minimum": 4096,
+          "recommended": 6144
+        }
+      },
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.1-fabric-0.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "4874859d803c973c7ea25e558a30cc9f",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/versions/1.21.1-fabric-0.20.1/1.21.1-fabric-0.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.1",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 657725,
+                "MD5": "850be48a3406b9efdf8e64b1c2db97f8",
+                "url": "https://nokimislayer.github.io/kimi-launcher-dist/repo/lib/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "cl.nokimislayer:chamosafio:0.1.0@jar",
+          "name": "Chamosafío",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 6615225,
+            "url": "https://nokimislayer.github.io/kimi-launcher-dist/servers/chamosafio-1.21.1/fabricmods/required/chamosafio-0.1.0.jar",
+            "MD5": "4fc4c12e888d955aa1fbeb033299cb01"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.116.18+1.21.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2453884,
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
+            "MD5": "229074b196b63a366ba2a12a19150f8c"
+          }
+        },
+        {
+          "id": "com.blackgear:platform:1.4.2@jar",
+          "name": "Platform",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 837643,
+            "url": "https://cdn.modrinth.com/data/i6fiqm5y/versions/UBpoaJQa/Platform-fabric-1.21.1-1.4.2.jar",
+            "MD5": "b56aa8ca45f601fb9c453c8ef5444df3"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.8.13+mc1.21.1@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1574609,
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+            "MD5": "5d9c08eefe9ea23cd5201e93332e3450"
+          }
+        },
+        {
+          "id": "com.blackgear.vanillabackport.core:vanillabackport:1.2.2@jar",
+          "name": "VanillaBackport",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 63988749,
+            "url": "https://cdn.modrinth.com/data/6xwxDTgf/versions/pdLJZwZ1/VanillaBackport-fabric-1.21.1-1.2.2.jar",
+            "MD5": "c457eb7a9cd73eca4d03d65dc0aa4e42"
+          }
+        },
+        {
+          "id": "foundry.veil:veil:4.5.2@jar",
+          "name": "Veil",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3435939,
+            "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/IPPpMp5P/veil-fabric-1.21.1-4.5.2.jar",
+            "MD5": "1217b56c00c6fb0161508e2e87c24919"
+          }
+        }
+      ]
+    }
+  ]
+}
